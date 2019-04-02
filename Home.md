@@ -1,6 +1,8 @@
 Welcome to the django-it-services wiki!
 
 ## Pacchetti utilizzati
+
+* https://django-project-skeleton.readthedocs.io/en/latest/index.html
 * https://django-bootstrap4.readthedocs.io/en/stable/
 
 ### LDAP
