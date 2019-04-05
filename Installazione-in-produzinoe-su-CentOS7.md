@@ -40,7 +40,14 @@
  pip install django-ldapdb
 
 ````
-
+* Installare la versione di mod_wsgi compilata per python36, vedi https://modwsgi.readthedocs.io/en/develop/user-guides/quick-installation-guide.html
+````
+ tar xvfz mod_wsgi4.5.6.tar.gz
+ cd mod_wsgi-4.6.5/
+ ./configure --with-python=/usr/bin/python36
+ make
+ make install
+````
 
 
 
