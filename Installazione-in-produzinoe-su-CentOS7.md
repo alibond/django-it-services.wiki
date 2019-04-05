@@ -12,8 +12,35 @@
 ````
 * Aggiungere il percorso di ricerca per le librerie (info su: https://www.gabrielemerli.com/?p=70)
 ````
-cd /etc/ld.so.conf.d/
-echo /usr/local/lib >> sqlite3.27.2.conf
-ldconfig -v
+ cd /etc/ld.so.conf.d/
+ echo /usr/local/lib >> sqlite3.27.2.conf
+ ldconfig -v
 ````
+
+* Installare Python3.6
+````
+ yum install centos-release-scl
+ yum install python36
+ yum install python36-devel
+````
+
+* Creare ambiente virtualenv
+````
+ cd /opt/
+ yum install centos-release-scl
+ yum install python36
+ python3.6 -m venv djangovenv2.2
+ 
+ source djangovenv2.2/bin/activate
+ pip install --upgrade pip
+ pip install django
+ 
+ pip install django-bootstrap4
+ pip install django-crispy-forms
+ pip install django-ldapdb
+
+````
+
+
+
 
