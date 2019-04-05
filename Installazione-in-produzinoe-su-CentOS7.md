@@ -24,7 +24,7 @@
  yum install python36-devel
 ````
 
-* Creare ambiente virtualenv
+* Creare ambiente virtualenv e installare i pacchetti Python
 ````
  cd /opt/
  yum install centos-release-scl
