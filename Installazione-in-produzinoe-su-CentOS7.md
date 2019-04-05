@@ -5,10 +5,10 @@
     cd /opt
     wget https://www.sqlite.org/2019/sqlite-autoconf-3270200.tar.gz
     tar xvfz sqlite-autoconf-3270200.tar.gz
+    cd sqlite-autoconf-3270200
+    ./configure
+    make
+    make install
 
-cd sqlite-autoconf-3270200
-./configure
-make
-make install
-
+fgd
 
