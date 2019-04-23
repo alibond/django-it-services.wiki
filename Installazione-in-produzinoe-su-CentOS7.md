@@ -17,6 +17,7 @@
  ldconfig -v
 ````
 
+## Python e il resto
 * Installare Python3.6
 ````
  yum install centos-release-scl
